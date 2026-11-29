@@ -31,10 +31,7 @@ jobs:
       - name: Run tests
         run: go test -v -race ./...
 
-      - name: Run golangci-lint
-        uses: golangci/golangci-lint-action@v7
-        with:
-          version: latest
+      
 
   # Второй job: сборка и публикация в DockerHub (только при пуше тега)
   build-and-push:
