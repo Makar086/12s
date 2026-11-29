@@ -1,5 +1,5 @@
 # Использую GitHub Container Registry, т.к. Docker Hub недоступен
-FROM golang:1.23-alpine AS builder
+FROM golang:1.26-alpine AS builder
 
 WORKDIR /12s
 
