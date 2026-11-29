@@ -2,11 +2,11 @@
 
 on:
   push:
-    branches: [ main, qwe ]
+    branches: [ main, final ]
     tags:
       - 'v*' 
   pull_request:
-    branches: [ main, qwe ]
+    branches: [ main, final ]
 
 jobs:
   # Первый job: проверка кода и запуск тестов
