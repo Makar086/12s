@@ -32,7 +32,6 @@ jobs:
         run: go test -v -race ./...
 
       
-
   # Второй job: сборка и публикация в DockerHub (только при пуше тега)
   build-and-push:
     name: Build and Push to DockerHub
