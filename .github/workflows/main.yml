@@ -10,8 +10,8 @@ on:
 
 jobs:
   # Первый job: проверка кода и запуск тестов
-  test-and-lint:
-    name: Test and Lint
+  test:
+    name: Test
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
@@ -37,7 +37,7 @@ jobs:
     name: Build and Push to DockerHub
     runs-on: ubuntu-latest
     # Запускается только после успешного прохождения тестов
-    needs: test-and-lint
+    needs: test
     # Условие: запускать только если событие связано с созданием тега
     if: startsWith(github.ref, 'refs/tags/')
     
